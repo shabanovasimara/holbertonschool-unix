@@ -2,3 +2,4 @@
 1-listfiles: Displays current directory contents in long format.
 2-listmorefiles: lists all files, including hidden files, in long format.
 3-back: Changes the working directory to the previous one.
+4-lists: Lists all files in the current, parent and /boot directories in long format.
